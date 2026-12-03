@@ -1,0 +1,30 @@
+BLUE TEAM - DETECTION AND INVESTIGATION REPORT
+
+1. Introduction
+
+The Blue Team focuses on detecting, analysing, and responding to suspicious activities identified during the APT investigation.
+
+2. Suspicious Activity Detection
+
+The APT event log revealed the following suspicious events:
+
+->Repeated failed login attempts for user Alice.
+->Successful administrator login from the same source IP.
+->Creation of a scheduled task named System Update.
+->Unusual external network connection.
+->Large outbound data transfer.
+
+3. Investigation
+
+The events were reviewed to identify possible unauthorised access, persistence, and data exfiltration.
+The sequence of activities indicates potential security threats requiring further investigation.
+
+4. Incident Timeline
+
+The log recorded suspicious login activity, administrator access, scheduled task creation, unusual network communication, and a large outbound transfer.
+
+5. Conclusion
+
+The investigation identified several suspicious events that may indicate a multi-stage APT attack, continuous monitoring, log analysis, and timely incident
+response are important for protecting systems and networks.
+

@@ -1,0 +1,118 @@
+Multi-Stage APT Attack Simulation and Incident Response Report
+
+1. Introduction     
+
+The objective of this project is to simulate and investigate a multi-stage APT attack using open-source SOC concepts and tools.
+The project covers attack simulation, security monitoring, threat intelligence, and incident response.
+The investigation is conducted in a controlled lab environment for educationaal purposes.
+
+2. Phase 1: Attack Simulation (Red Team)
+
+The Red Team phase focuses on understanding how attackers may gain initial access, establish persistence, escalate privileges, move laterally, and attempt
+data exfiltration.
+The attcak stages will be represented through controlled lab activities and simulated security events.
+No real external systems will be targeted.
+
+3. Initial Access
+
+It is the first stage of an attack in which an attacker attempts to enter a system without authorization.
+In this lab simulation, multiple failed login attempts were recorded for user Alice, followed by a successful administrator login from the same source IP
+address.
+This activity was identified as suspicious and requires further investigation.
+
+4. Persistence and Privilege Escalation
+
+Persistence allows an attacker to maintain access to a compromised system.
+During the lab investigation, a new scheduled task named System Update was recorded.
+This activity may indicate an attempt to establish persistence. Further analysis is required to determine whether the task was legitimate or malicious.
+
+5. Lateral Movement
+
+This occurs when an attacker attempts to move from one compromised system to another within a network.
+In this project, lateral movement is considered as a simulated attack stage. Network and authentication logs can be examined to identify suspicious access
+between systems.
+No actual lateral movement was performed.
+
+6. Data Exfiltration
+
+Data exfiltration occurs when sensitive information is transferred outside an organisation without authorization.
+During this, an unusual external network connection and a large outbound data transfer were observed in the APT events log.
+These activities may indicate possible data exfiltration and require further investigation.
+
+7. Phase 2: Attack Detection and Investigation(Blue Team)
+
+The Blue Team phase focuses on identifying suspicious activities through security monitoring and log analysis.
+The APT events log was examined to identify failed login attempts,administrator access, scheduled task creation, unusual network connections, and large
+outbound data transfers.
+These events were reviewed as potential indicators of a security incident.
+
+8. Security Event Analysis
+
+The following suspicious events were identified during log analysis:
+
+-Multiple failed login attempts for user Alice.
+-Successful administrator login from the same source IP.
+-Creation of a scheduled task named System Update.
+-An unusual external network connection.
+-A large outbound data transfer.
+
+These events may indicate unauthorized access, persistence, and possible data exfiltraation.
+
+9. Indicators of Compromise(IOCs)
+
+The following indicators were identified from the API events log:
+
+-Suspicious source IP: 192.168.1.50
+-Unusual external connection: 203.0.113.2
+-Suspicious activity: Multiple failed login attempts.
+-Account involved: Alice and Administrator.
+-Persistence indicator: New scheduled task named System Update.
+-Possible data exfiltration: Large outbound data transfer.
+
+These indicators require further validation  before being classified as confirmed malicious.
+
+10. Phase 3: Threat Intelligence and Mitigation
+
+The Threat intelligence phase focuses on identifying IOCs, improving detection capabilities, and recommending security measures.
+The identified Ip addresses and suspicious activities can be document for further threat intelligence analysis.
+Detection rules using YARA and Sigma can help identify similar suspicious activities in the future.
+
+Recommended mitigation measures include:
+
+-Enforce strong passwords and multi-factor authentication.
+-Monitor administrator login activities.
+-Review newly created scheduled tasks.
+-Monitor unusual outbound network traffic.
+-Regularly update operating systems and security tools.
+-Investigate suspicious IP addresses and network connections.
+
+11. Incident Response and Remediation
+
+The following response actions are recommended:
+
+1. Investigate suspicious login attempts.
+2. Verify the administrator account activity.
+3. Examine the newly created scheduled task.
+4. Investigate unusual external network connection.
+5. Review large outbound data transfers.
+6. Block confirmed malicious indicators.
+7. Strengthen authentication and access controls.
+8. Continue monitoring system logs for suspicious activities.
+
+12. Conclusion
+
+This project provided practical experience in understanding multi-stage APT attacks and basic SOC investigation techniques.
+The analysis covered suspicious login attempts, administrator access, scheduled task creation, unusual network connections, and possible data
+exfiltration.
+The project also highlighted the importance of threat intelligence, security monitoring, incident response, and preventive security measures.
+Further investigation and continuous monitoring are necessary to confirm and respond to potential APT incidents.
+
+13. Tools Used
+
+-Ubuntu Linux
+-Linux Terminal
+-Nano Text Editor
+-System Log Files
+-Basic Log Analysis Commands
+
+

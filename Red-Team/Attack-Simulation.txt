@@ -1,0 +1,32 @@
+RED TEAM - ATTACK SIMULATION
+
+1. Introduction
+
+The Red Team phase documents the possible stages of a multi-stage APT attack in a controlled Ubuntu lab environment.
+
+2. Initial Access
+
+The APT log recorded repeated failed login attempts for user Alice, followed by a successful administrator login from the same source IP.
+This activity may indicate unauthorised access.
+
+3. Persistence
+
+A scheduled task named System Update was created.This could indicate an attempt to maintain access,although its purpose require verification.
+
+4. Privilege Escalation
+
+The administrator login was identified as a potebtial security concern. The available evidence does not confirm privilege escalation.
+
+5. Lateral Movement
+
+It was documented as a simulated attack stage. No actual movement between systems was performed.
+
+6. Data Exfiltration
+
+The log recorded an unusual external connection and a large outbound data transfer, suggesting possible data exfiltration.
+
+7. Conclusion
+
+The investigation identified suspicious login activity, a scheduled task, unusual network communication, and possible data exfiltration.
+These findings support further Blue Team investigation.
+

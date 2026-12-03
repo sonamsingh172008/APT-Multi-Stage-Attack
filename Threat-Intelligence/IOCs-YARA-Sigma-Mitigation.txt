@@ -1,0 +1,34 @@
+THREAT INTELLIGENCE AND MITIGATION REPORT
+
+1. Introduction
+
+Threat Intelligence helps identify suspicious indicators and improve an organisation's security.
+
+2. Indicators of Compromise(IOCs)
+
+The investigation identifies these potential indicators:
+
+
+>Repeated failed login attempts.
+>Suspicious administrator login.
+>Unexpected scheduled task named System Update.
+>Unusual external network connection.
+>Large outbound data transfer.
+
+3. Detection Rules
+
+YARA rules can help identify suspicious files, while Sigma rules can detect suspicious activity in system logs.
+These rules are recommended for further testing in a suitable security environment.
+
+4. Mitigation Measures
+
+>Use strong passwords and multi-factor authentication.
+>Disable unauthorised accounts and scheduled tasks.
+>Monitor network traffic and outbound data transfers.
+>Apply security updates regularly.
+>Maintain system logs and review security alerts.
+
+5. Conclusion
+
+The identified indicators and recommended security measures can help detect potential APT activity, reduce security risks, and improve icident response.
+
